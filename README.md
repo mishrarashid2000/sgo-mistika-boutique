@@ -74,3 +74,4 @@ Uninstall 2026.x, reinstall the 2025.4 build, and open the original project file
 Sgo Mistika Boutique is a product of SGO. All trademarks, product names, and company names mentioned are the property of their respective owners. Release dates and version numbers in these notes reflect the current Windows build and may differ for other platforms or distribution channels.
 
 <!-- m:d7f65f3344 -->
+
